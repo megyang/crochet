@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pattern Math Check"
+  short_description: "Validate crochet sizing and repeat arithmetic"
+  default_prompt: "Use $pattern-math-check to verify pattern gauge, sizing, and repeat math."

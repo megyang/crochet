@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" preserveAspectRatio="none" role="img" aria-label="Illustrated crochet pullover for the Loopwise guided demo">
+  <rect width="900" height="900" fill="#e9e5dc"/>
+  <path d="M310 155l90-35h100l90 35 175 135-88 112-92-73v421H315V329l-92 73-88-112z" fill="#ad6b62" stroke="#874e49" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M398 120q52 82 104 0" fill="none" stroke="#f1d2c4" stroke-width="26"/>
+  <g fill="#f0c1ad" stroke="#874e49" stroke-width="4">
+    <circle cx="360" cy="355" r="22"/><circle cx="450" cy="355" r="22"/><circle cx="540" cy="355" r="22"/>
+    <circle cx="360" cy="440" r="22"/><circle cx="450" cy="440" r="22"/><circle cx="540" cy="440" r="22"/>
+    <circle cx="360" cy="525" r="22"/><circle cx="450" cy="525" r="22"/><circle cx="540" cy="525" r="22"/>
+  </g>
+  <g stroke="#f1d2c4" stroke-width="12">
+    <path d="M325 635h250M325 665h250M325 695h250M325 725h250"/>
+  </g>
+</svg>

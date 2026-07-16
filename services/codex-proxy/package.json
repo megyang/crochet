@@ -1,0 +1,12 @@
+{
+  "name": "crochet-codex-proxy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs"
+  },
+  "dependencies": {
+    "@openai/codex-sdk": "^0.144.1"
+  }
+}

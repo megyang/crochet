@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual QA"
+  short_description: "Check the crochet app critical UI flows"
+  default_prompt: "Use $visual-qa to test upload, annotation, zoom, and pattern editor flows."

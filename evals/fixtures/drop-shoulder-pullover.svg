@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <rect width="640" height="640" fill="#f2eee5"/>
+  <path d="M210 130h220l100 90-65 80-50-38v248H225V262l-50 38-65-80z" fill="#527563"/>
+  <path d="M275 130q45 80 90 0" fill="#f2eee5"/>
+  <g fill="none" stroke="#d7e2da" stroke-width="7" opacity=".85">
+    <path d="M236 205h168M236 232h168M236 259h168M236 286h168M236 313h168M236 340h168M236 367h168M236 394h168M236 421h168M236 448h168"/>
+  </g>
+  <text x="320" y="575" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#35483e">Synthetic UI fixture — not evaluation evidence</text>
+</svg>

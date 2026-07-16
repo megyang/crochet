@@ -1,0 +1,4 @@
+interface:
+  display_name: "Golden Eval"
+  short_description: "Run and interpret the crochet golden suite"
+  default_prompt: "Use $golden-eval to run the golden suite and summarize regressions."

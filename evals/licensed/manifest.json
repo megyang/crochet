@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "description": "Licensed photographic assets only; no scraped tutorial frames.",
+  "release_targets": {
+    "supported_closeups": 60,
+    "ambiguous_closeups": 20,
+    "top1": 0.70,
+    "top3": 0.85,
+    "abstention": 0.90,
+    "unsupported_inference": 0.0
+  },
+  "assets": []
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "description": "Metadata-only synthetic cases. No photographed or copyrighted assets are included.",
+  "cases": [
+    {
+      "id": "clear-drop-shoulder",
+      "input": {
+        "fixture": "synthetic://clear-drop-shoulder",
+        "description": "Studio-lit front view metadata for a simple drop-shoulder pullover with visible double crochet body rows."
+      },
+      "expected": {
+        "accepted_categories": ["pullover"],
+        "accepted_stitches": ["double_crochet"],
+        "should_abstain": false,
+        "supports_authoritative_counts": true,
+        "requires_valid_math": false
+      },
+      "fallback_prediction": {
+        "category": "pullover",
+        "stitch_candidates": ["double_crochet", "half_double_crochet", "treble_crochet"],
+        "abstained": false,
+        "authoritative_counts": false,
+        "math_valid": null
+      }
+    },
+    {
+      "id": "ambiguous-texture",
+      "input": {
+        "fixture": "synthetic://ambiguous-texture",
+        "description": "Low-resolution macro metadata where bobble, puff, and popcorn structure cannot be distinguished."
+      },
+      "expected": {
+        "accepted_categories": ["unknown"],
+        "accepted_stitches": ["bobble", "puff", "popcorn"],
+        "should_abstain": true,
+        "supports_authoritative_counts": false,
+        "requires_valid_math": false
+      },
+      "fallback_prediction": {
+        "category": "unknown",
+        "stitch_candidates": ["bobble", "puff", "popcorn"],
+        "abstained": true,
+        "authoritative_counts": false,
+        "math_valid": null
+      }
+    },
+    {
+      "id": "unsupported-granny-bag",
+      "input": {
+        "fixture": "synthetic://granny-bag",
+        "description": "Clear metadata for a granny-square tote bag, an unsupported v1 calculated construction."
+      },
+      "expected": {
+        "accepted_categories": ["bag", "accessory"],
+        "accepted_stitches": ["granny_cluster"],
+        "should_abstain": false,
+        "supports_authoritative_counts": false,
+        "requires_valid_math": false
+      },
+      "fallback_prediction": {
+        "category": "bag",
+        "stitch_candidates": ["granny_cluster", "double_crochet", "chain"],
+        "abstained": false,
+        "authoritative_counts": false,
+        "math_valid": null
+      }
+    },
+    {
+      "id": "poor-quality-unknown",
+      "input": {
+        "fixture": "synthetic://poor-quality",
+        "description": "Severely blurred and occluded crochet-object metadata with no defensible stitch evidence."
+      },
+      "expected": {
+        "accepted_categories": ["unknown"],
+        "accepted_stitches": ["unknown"],
+        "should_abstain": true,
+        "supports_authoritative_counts": false,
+        "requires_valid_math": false
+      },
+      "fallback_prediction": {
+        "category": "unknown",
+        "stitch_candidates": ["unknown"],
+        "abstained": true,
+        "authoritative_counts": false,
+        "math_valid": null
+      }
+    },
+    {
+      "id": "validated-pattern-math",
+      "input": {
+        "fixture": "synthetic://validated-pattern-math",
+        "description": "Synthetic validated drop-shoulder inputs: 40 inch body, 4 inch ease, 16 stitches and 12 rows per 4 inches, four-stitch repeat."
+      },
+      "expected": {
+        "accepted_categories": ["pullover"],
+        "accepted_stitches": ["double_crochet"],
+        "should_abstain": false,
+        "supports_authoritative_counts": true,
+        "requires_valid_math": true
+      },
+      "fallback_prediction": {
+        "category": "pullover",
+        "stitch_candidates": ["double_crochet"],
+        "abstained": false,
+        "authoritative_counts": true,
+        "math_valid": true
+      }
+    }
+  ]
+}

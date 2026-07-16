@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crochet Domain"
+  short_description: "Apply crochet terminology and evidence rules"
+  default_prompt: "Use $crochet-domain to review this crochet analysis for correct terminology and evidence."
